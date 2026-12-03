@@ -8,7 +8,7 @@ describe('Navbar', () => {
     render(<Navbar />)
 
     expect(screen.getByRole('link', { name: /Rahul S Kumar, home/i })).toBeInTheDocument()
-    for (const label of ['Home', 'About', 'Skills', 'Experience', 'Projects', 'Contact']) {
+    for (const label of ['Home', 'About', 'Skills', 'Experience', 'Education', 'Projects', 'Contact']) {
       const link = screen.getByRole('link', { name: label })
       expect(link).toHaveAttribute('href', `#${label.toLowerCase()}`)
     }

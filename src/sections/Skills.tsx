@@ -8,9 +8,8 @@ export function Skills() {
     <Section id="skills" labelledBy="skills-heading">
       <SectionHeading
         id="skills-heading"
-        eyebrow="Skills"
-        title="Technical skills"
-        description="Labels describe how I have used a technology. They are not proficiency scores."
+        eyebrow="Practice"
+        title="Skills"
       />
       <div className="mt-8 border-b border-border">
         {skillGroups.map((group) => (

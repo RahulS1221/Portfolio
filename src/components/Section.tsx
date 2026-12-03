@@ -17,7 +17,7 @@ export function Section({
   reveal?: boolean
 }) {
   const reduce = useReducedMotion()
-  const classes = cn('scroll-mt-20 py-16 sm:py-20 lg:py-24', className)
+  const classes = cn('scroll-mt-20 py-16 sm:py-20 lg:py-24', id === 'home' ? undefined : 'border-t border-border', className)
 
   if (!reveal || reduce) {
     return (

@@ -1,8 +1,5 @@
-export type SkillLevel = 'Production use' | 'Working experience' | 'Exposure' | 'Practice'
-
 export type Skill = {
   name: string
-  level: SkillLevel
   description: string
 }
 
@@ -25,98 +22,38 @@ export type SkillGroup = {
 export const skillGroups: SkillGroup[] = [
   {
     id: 'frontend',
-    title: 'Frontend Development',
+    title: 'Frontend',
     summary: 'Interfaces, component structure, and responsive layout.',
     skills: [
-      {
-        name: 'React.js',
-        level: 'Production use',
-        description: 'Primary library for product and admin interfaces.',
-      },
-      {
-        name: 'TypeScript',
-        level: 'Production use',
-        description: 'Typed components, API clients, and shared models.',
-      },
-      {
-        name: 'JavaScript',
-        level: 'Production use',
-        description: 'Core language across the frontend codebase.',
-      },
-      {
-        name: 'HTML5',
-        level: 'Production use',
-        description: 'Semantic structure for pages and application views.',
-      },
-      {
-        name: 'CSS3',
-        level: 'Production use',
-        description: 'Layout, responsive styling, and consistent UI.',
-      },
-      {
-        name: 'Responsive Web Design',
-        level: 'Production use',
-        description: 'Mobile-first layouts for application screens.',
-      },
-      {
-        name: 'Material UI',
-        level: 'Production use',
-        description: 'Component library used on production React apps.',
-      },
-      {
-        name: 'Vite',
-        level: 'Production use',
-        description: 'Build tool for modern React applications.',
-      },
-      {
-        name: 'Next.js',
-        level: 'Practice',
-        description: 'Study and practice projects, not my main production stack.',
-      },
+      { name: 'React.js', description: 'Primary library for product and admin interfaces.' },
+      { name: 'TypeScript', description: 'Typed components, API clients, and shared models.' },
+      { name: 'JavaScript', description: 'Core language across the frontend codebase.' },
+      { name: 'HTML5', description: 'Semantic structure for pages and application views.' },
+      { name: 'CSS3', description: 'Layout, responsive styling, and consistent UI.' },
+      { name: 'Responsive Web Design', description: 'Mobile-first layouts for application screens.' },
+      { name: 'Material UI', description: 'Component library used on production React apps.' },
+      { name: 'Vite', description: 'Build tool for modern React applications.' },
+      { name: 'Next.js', description: 'Study and practice projects, not my main production stack.' },
     ],
   },
   {
     id: 'state',
-    title: 'State Management',
-    summary: 'Shared client state without pretending every app needs a store.',
+    title: 'State',
+    summary: 'Shared client state where a screen actually needs it.',
     skills: [
-      {
-        name: 'Redux / Redux Toolkit',
-        level: 'Working experience',
-        description: 'Shared client state on larger application screens.',
-      },
-      {
-        name: 'React Context API',
-        level: 'Working experience',
-        description: 'Local shared state where a store would be unnecessary.',
-      },
+      { name: 'Redux / Redux Toolkit', description: 'Shared client state on larger application screens.' },
+      { name: 'React Context API', description: 'Local shared state where a store would be unnecessary.' },
     ],
   },
   {
     id: 'backend',
-    title: 'Backend Development',
-    summary: 'Services that support the interfaces, not a separate career track.',
+    title: 'Backend',
+    summary: 'Services that support the interfaces.',
     skills: [
-      {
-        name: 'Node.js',
-        level: 'Production use',
-        description: 'Services behind commerce, loyalty, and product workflows.',
-      },
-      {
-        name: 'Express.js',
-        level: 'Production use',
-        description: 'REST services for application features.',
-      },
-      {
-        name: 'REST APIs',
-        level: 'Production use',
-        description: 'Designing and integrating HTTP APIs.',
-      },
-      {
-        name: 'GraphQL',
-        level: 'Production use',
-        description: 'AppSync and other GraphQL APIs, including subscriptions.',
-      },
+      { name: 'Node.js', description: 'Services behind commerce, loyalty, and product workflows.' },
+      { name: 'Express.js', description: 'REST services for application features.' },
+      { name: 'REST APIs', description: 'Designing and integrating HTTP APIs.' },
+      { name: 'GraphQL', description: 'AppSync and other GraphQL APIs, including subscriptions.' },
     ],
   },
   {
@@ -124,16 +61,8 @@ export const skillGroups: SkillGroup[] = [
     title: 'Databases',
     summary: 'Relational and NoSQL models used by the products I work on.',
     skills: [
-      {
-        name: 'PostgreSQL',
-        level: 'Production use',
-        description: 'Relational models for product and admin data.',
-      },
-      {
-        name: 'DynamoDB',
-        level: 'Production use',
-        description: 'NoSQL models and synchronization with other stores.',
-      },
+      { name: 'PostgreSQL', description: 'Relational models for product and admin data.' },
+      { name: 'DynamoDB', description: 'NoSQL models and synchronization with other stores.' },
     ],
   },
   {
@@ -141,115 +70,39 @@ export const skillGroups: SkillGroup[] = [
     title: 'Cloud and AWS',
     summary: 'Services I have used to ship and run product features.',
     skills: [
-      {
-        name: 'AWS Lambda',
-        level: 'Production use',
-        description: 'Sync jobs, Cognito triggers, and email handling.',
-      },
-      {
-        name: 'AWS S3',
-        level: 'Production use',
-        description: 'Object storage in product delivery.',
-      },
-      {
-        name: 'AWS CloudFront',
-        level: 'Production use',
-        description: 'Content delivery in front of deployed assets.',
-      },
-      {
-        name: 'AWS Elastic Beanstalk',
-        level: 'Production use',
-        description: 'Hosting for backend services.',
-      },
-      {
-        name: 'AWS AppSync',
-        level: 'Production use',
-        description: 'GraphQL APIs, authorization, and live subscriptions.',
-      },
-      {
-        name: 'AWS Cognito',
-        level: 'Production use',
-        description: 'Authentication and user lifecycle triggers.',
-      },
-      {
-        name: 'AWS Route 53',
-        level: 'Exposure',
-        description: 'Exposure alongside other AWS delivery work.',
-      },
-      {
-        name: 'AWS EventBridge',
-        level: 'Exposure',
-        description: 'Exposure alongside other AWS integration work.',
-      },
+      { name: 'AWS Lambda', description: 'Sync jobs, Cognito triggers, and email handling.' },
+      { name: 'AWS S3', description: 'Object storage in product delivery.' },
+      { name: 'AWS CloudFront', description: 'Content delivery in front of deployed assets.' },
+      { name: 'AWS Elastic Beanstalk', description: 'Hosting for backend services.' },
+      { name: 'AWS AppSync', description: 'GraphQL APIs, authorization, and live subscriptions.' },
+      { name: 'AWS Cognito', description: 'Authentication and user lifecycle triggers.' },
+      { name: 'AWS Route 53', description: 'Used alongside other AWS delivery work.' },
+      { name: 'AWS EventBridge', description: 'Used alongside other AWS integration work.' },
     ],
   },
   {
     id: 'commerce',
-    title: 'E-commerce and Integrations',
+    title: 'Commerce',
     summary: 'Shopify and payment work from employment on HumSum.',
     skills: [
-      {
-        name: 'Shopify APIs',
-        level: 'Production use',
-        description: 'Admin REST and GraphQL for catalog and orders.',
-      },
-      {
-        name: 'Shopify customization',
-        level: 'Production use',
-        description: 'Store behavior around products, gifts, and orders.',
-      },
-      {
-        name: 'Product management',
-        level: 'Production use',
-        description: 'Creating and maintaining sellable catalog data.',
-      },
-      {
-        name: 'Checkout and payment workflows',
-        level: 'Production use',
-        description: 'Checkout and payments, including Square on HumSum.',
-      },
-      {
-        name: 'Order management',
-        level: 'Production use',
-        description: 'Order retrieval and lifecycle updates.',
-      },
-      {
-        name: 'Shipping and fulfillment integrations',
-        level: 'Production use',
-        description: 'Fulfillment data kept in sync with internal records.',
-      },
+      { name: 'Shopify APIs', description: 'Admin REST and GraphQL for catalog and orders.' },
+      { name: 'Shopify customization', description: 'Store behavior around products, gifts, and orders.' },
+      { name: 'Product management', description: 'Creating and maintaining sellable catalog data.' },
+      { name: 'Checkout and payment workflows', description: 'Checkout and payments, including Square on HumSum.' },
+      { name: 'Order management', description: 'Order retrieval and lifecycle updates.' },
+      { name: 'Shipping and fulfillment integrations', description: 'Fulfillment data kept in sync with internal records.' },
     ],
   },
   {
     id: 'tools',
-    title: 'Development Tools',
+    title: 'Tools',
     summary: 'Day-to-day tools for shipping and coordinating work.',
     skills: [
-      {
-        name: 'Git',
-        level: 'Production use',
-        description: 'Branch-based workflow across environments.',
-      },
-      {
-        name: 'GitHub',
-        level: 'Production use',
-        description: 'Code hosting and pull requests.',
-      },
-      {
-        name: 'GitHub Actions',
-        level: 'Production use',
-        description: 'Automated build, test, and AWS deployment.',
-      },
-      {
-        name: 'Jira',
-        level: 'Production use',
-        description: 'Ticket tracking with the rest of the team.',
-      },
-      {
-        name: 'npm',
-        level: 'Production use',
-        description: 'Package management for JavaScript projects.',
-      },
+      { name: 'Git', description: 'Branch-based workflow across environments.' },
+      { name: 'GitHub', description: 'Code hosting and pull requests.' },
+      { name: 'GitHub Actions', description: 'Automated build, test, and AWS deployment.' },
+      { name: 'Jira', description: 'Ticket tracking with the rest of the team.' },
+      { name: 'npm', description: 'Package management for JavaScript projects.' },
     ],
   },
 ]
