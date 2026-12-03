@@ -12,7 +12,7 @@ export function SectionHeading({
   return (
     <header className="max-w-2xl">
       <p className="text-sm text-muted">{eyebrow}</p>
-      <h2 id={id} className="mt-1 text-[1.85rem] text-text sm:text-4xl">
+      <h2 id={id} className="mt-2 text-4xl text-text sm:text-5xl">
         {title}
       </h2>
       {description ? <p className="mt-4 text-base leading-7 text-muted">{description}</p> : null}

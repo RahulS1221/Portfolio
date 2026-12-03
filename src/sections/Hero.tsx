@@ -12,7 +12,7 @@ export function Hero() {
           <p className="text-sm text-muted">{profile.role}</p>
           <h1
             id="home-heading"
-            className="mt-3 max-w-3xl text-[2.35rem] leading-[1.05] text-text sm:text-5xl lg:text-[3.35rem]"
+            className="mt-4 max-w-3xl text-[2.6rem] leading-[1.02] text-text sm:text-6xl lg:text-[4.25rem]"
           >
             Building modern web experiences with React and TypeScript.
           </h1>
