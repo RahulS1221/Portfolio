@@ -4,13 +4,12 @@ import { cn } from '../lib/utils.ts'
 type Variant = 'primary' | 'secondary' | 'ghost'
 
 const variantClass: Record<Variant, string> = {
-  primary: 'bg-accent text-on-accent hover:bg-accent-strong',
-  secondary: 'border border-border text-text hover:border-text',
-  ghost: 'px-0 text-muted underline decoration-border underline-offset-4 hover:text-text hover:decoration-text',
+  primary: 'bg-accent px-4 text-on-accent hover:bg-accent-strong',
+  secondary: 'border border-border px-4 text-text hover:border-text',
+  ghost: 'text-muted underline decoration-border underline-offset-4 hover:text-text hover:decoration-text',
 }
 
-const baseClass =
-  'inline-flex min-h-11 items-center justify-center gap-2 px-4 text-sm transition-colors'
+const baseClass = 'inline-flex min-h-11 items-center justify-center gap-2 text-sm transition-colors'
 
 type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
   variant?: Variant

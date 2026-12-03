@@ -13,12 +13,9 @@ describe('Projects', () => {
     expect(screen.queryByRole('heading', { name: 'Interface Lab' })).not.toBeInTheDocument()
     expect(screen.getAllByText('Employment work')).toHaveLength(3)
     expect(screen.getAllByRole('link', { name: /HumSum website/i })).toHaveLength(2)
-    expect(screen.getAllByRole('button', { name: 'View case study' })).toHaveLength(4)
+    expect(screen.getAllByRole('button', { name: /View case study/ })).toHaveLength(4)
 
-    const caseStudies = screen.getAllByRole('button', { name: 'View case study' })
-    const humsumButton = caseStudies[0]
-    if (!humsumButton) throw new Error('Missing HumSum case study button')
-    await user.click(humsumButton)
+    await user.click(screen.getByRole('button', { name: 'View case study: HumSum' }))
     const humsum = screen.getByRole('dialog')
     expect(within(humsum).getByRole('heading', { name: 'HumSum' })).toBeInTheDocument()
     expect(within(humsum).getByText(/I do not own HumSum/i)).toBeInTheDocument()
