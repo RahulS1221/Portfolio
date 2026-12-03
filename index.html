@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      try {
+        var stored = localStorage.getItem("theme");
+        var theme = stored === "light" ? "light" : "dark";
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+        var color = document.querySelector('meta[name="theme-color"]');
+        if (color) color.setAttribute("content", theme === "light" ? "#F4F1EA" : "#000000");
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <title>Rahul S Kumar | Frontend Developer | React & TypeScript</title>
+    <meta
+      name="description"
+      content="Portfolio of Rahul S Kumar, a frontend developer with 3 years of experience building modern web applications using React, TypeScript, JavaScript and modern web technologies."
+    />
+    <meta name="author" content="Rahul S Kumar" />
+    <meta name="robots" content="index, follow" />
+    <!-- Replace the canonical URL and og:url with the production domain before publishing. -->
+    <link rel="canonical" href="https://your-domain.example/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Rahul S Kumar | Frontend Developer | React & TypeScript" />
+    <meta
+      property="og:description"
+      content="Portfolio of Rahul S Kumar, a frontend developer with 3 years of experience building modern web applications using React, TypeScript, JavaScript and modern web technologies."
+    />
+    <meta property="og:url" content="https://your-domain.example/" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Rahul S Kumar | Frontend Developer | React & TypeScript" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Rahul S Kumar, a frontend developer with 3 years of experience building modern web applications using React, TypeScript, JavaScript and modern web technologies."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "name": "Rahul S Kumar",
+            "jobTitle": "Frontend Developer",
+            "email": "mailto:rahulpallikavu@gmail.com",
+            "telephone": "+91-82899-50852",
+            "url": "https://your-domain.example/",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Ernakulam",
+              "addressCountry": "IN"
+            },
+            "sameAs": [
+              "https://github.com/Rahulskumar12",
+              "https://www.linkedin.com/in/rahul-s-kumar-96a4491b5/"
+            ],
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Aptlylabs",
+              "url": "https://aptlylabs.com/"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Model Engineering College"
+            },
+            "knowsAbout": ["React", "TypeScript", "JavaScript", "Node.js", "GraphQL", "Shopify", "AWS"]
+          },
+          {
+            "@type": "WebSite",
+            "name": "Rahul S Kumar",
+            "url": "https://your-domain.example/",
+            "description": "Portfolio of Rahul S Kumar, a frontend developer with 3 years of experience building modern web applications using React, TypeScript, JavaScript and modern web technologies."
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <p>
+        This portfolio needs JavaScript for the interactive version. You can still email Rahul S Kumar at
+        rahulpallikavu@gmail.com.
+      </p>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

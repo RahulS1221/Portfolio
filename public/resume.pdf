@@ -1,0 +1,133 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 3299 >>
+stream
+BT /F2 20 Tf 50 730 Td (RAHUL S KUMAR) Tj ET
+BT /F1 12 Tf 50 706 Td (Full Stack Developer) Tj ET
+BT /F1 10 Tf 50 684 Td (Ernakulam, India | +91 82899 50852 | rahulpallikavu@gmail.com) Tj ET
+BT /F1 10 Tf 50 662 Td (LinkedIn: linkedin.com/in/rahul-s-kumar-96a4491b5) Tj ET
+0.75 0.78 0.82 RG
+50 646 m 562 646 l S
+0 0 0 RG
+BT /F2 13 Tf 50 625 Td (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 11 Tf 50 604 Td (Full Stack Developer with 3+ years of experience building React and TypeScript) Tj ET
+BT /F1 11 Tf 50 590 Td (applications with Node.js, Express, and GraphQL across commerce, loyalty, and payments) Tj ET
+BT /F1 11 Tf 50 576 Td (workflows. Designs data layers in PostgreSQL and DynamoDB, integrates third-party) Tj ET
+BT /F1 11 Tf 50 562 Td (systems such as Shopify and Square, and keeps product, order, and fulfillment data) Tj ET
+BT /F1 11 Tf 50 548 Td (synchronized through webhooks and AWS services. Automates deployment with GitHub Actions) Tj ET
+BT /F1 11 Tf 50 534 Td (and AWS, and supports real-time updates through AppSync subscriptions and WebSockets.) Tj ET
+0.75 0.78 0.82 RG
+50 518 m 562 518 l S
+0 0 0 RG
+BT /F2 13 Tf 50 497 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 11 Tf 50 476 Td (Frontend: React, Next.js, TypeScript, Material UI, Redux Toolkit, Vite, HTML, CSS.) Tj ET
+BT /F1 11 Tf 50 453 Td (Backend: Node.js, Express, REST APIs, GraphQL, AWS AppSync, WebSockets.) Tj ET
+BT /F1 11 Tf 50 430 Td (Databases: PostgreSQL, MySQL, DynamoDB, Prisma, Sequelize, Redis.) Tj ET
+BT /F1 11 Tf 50 407 Td (Cloud: AWS Cognito, Lambda, S3, CloudFront, Elastic Beanstalk, Amplify, SES, OpenSearch,) Tj ET
+BT /F1 11 Tf 50 393 Td (GitHub Actions.) Tj ET
+BT /F1 11 Tf 50 370 Td (Integrations: Shopify Admin API, CrowdTwist, Stripe, Square, webhooks.) Tj ET
+BT /F1 11 Tf 50 347 Td (Tools: Git, Jira, Jest, Postman, npm.) Tj ET
+0.75 0.78 0.82 RG
+50 331 m 562 331 l S
+0 0 0 RG
+BT /F2 13 Tf 50 310 Td (WORK EXPERIENCE) Tj ET
+BT /F2 12 Tf 50 288 Td (Full Stack Developer, Aptlylabs) Tj ET
+BT /F1 11 Tf 50 265 Td (Ernakulam, India | August 2023 - Present) Tj ET
+BT /F1 10 Tf 50 243 Td (- Develop and maintain full-stack web applications using React, TypeScript, Material) Tj ET
+BT /F1 10 Tf 50 230 Td (  UI, Node.js, Express, REST APIs, GraphQL, and WebSockets across commerce, loyalty,) Tj ET
+BT /F1 10 Tf 50 217 Td (  and payments products.) Tj ET
+BT /F1 10 Tf 50 198 Td (- Integrate Shopify Admin REST and GraphQL APIs, CrowdTwist APIs, and Square SDKs for) Tj ET
+BT /F1 10 Tf 50 185 Td (  commerce, loyalty, donations, payments, rewards, and order processing.) Tj ET
+BT /F1 10 Tf 50 166 Td (- Implement Shopify webhook listeners with HMAC-SHA256 verification so product, order,) Tj ET
+BT /F1 10 Tf 50 153 Td (  and fulfillment data stay synchronized.) Tj ET
+BT /F1 10 Tf 50 134 Td (- Architect PostgreSQL, MySQL, and DynamoDB data models with Prisma and Sequelize,) Tj ET
+BT /F1 10 Tf 50 121 Td (  including cross-database synchronization.) Tj ET
+BT /F1 10 Tf 50 102 Td (- Engineer GraphQL APIs with AWS AppSync on DynamoDB, including subscriptions,) Tj ET
+BT /F1 10 Tf 50 89 Td (  OpenSearch-backed search, and Cognito authorization.) Tj ET
+BT /F1 10 Tf 50 70 Td (- Deliver AWS workloads across Cognito, Lambda, S3, CloudFront, Elastic Beanstalk,) Tj ET
+BT /F1 10 Tf 50 57 Td (  Amplify, CloudWatch, and SES.) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Length 3230 >>
+stream
+BT /F1 10 Tf 50 740 Td (- Delivered 7+ AWS Lambda functions covering synchronization for 16 entity types, 3) Tj ET
+BT /F1 10 Tf 50 727 Td (  Cognito lifecycle triggers, and an email service with 13+ transactional templates.) Tj ET
+BT /F1 10 Tf 50 708 Td (- Configured GitHub Actions for automated builds, testing, and AWS deployment.) Tj ET
+BT /F1 10 Tf 50 689 Td (- Coordinate delivery with Git and Jira across development, staging, and production.) Tj ET
+0.75 0.78 0.82 RG
+50 676 m 562 676 l S
+0 0 0 RG
+BT /F2 13 Tf 50 655 Td (PROJECTS) Tj ET
+BT /F2 11 Tf 50 634 Td (HumSum - Matter of Trust | August 2023 - Present) Tj ET
+BT /F1 11 Tf 50 611 Td (Social-impact platform for gift exchange, wish posting, and eco-commitments. Employment) Tj ET
+BT /F1 11 Tf 50 597 Td (work at Aptlylabs.) Tj ET
+BT /F1 10 Tf 50 575 Td (- Affiliate section supporting umbrella, canopy, and partner hierarchy for onboarding) Tj ET
+BT /F1 10 Tf 50 562 Td (  and product sales.) Tj ET
+BT /F1 10 Tf 50 543 Td (- PostgreSQL and DynamoDB schemas with DynamoDB Streams and Lambda for cross-database) Tj ET
+BT /F1 10 Tf 50 530 Td (  consistency.) Tj ET
+BT /F1 10 Tf 50 511 Td (- Shopify integration for catalog sync, order lifecycle, gift cards, and) Tj ET
+BT /F1 10 Tf 50 498 Td (  webhook-driven updates.) Tj ET
+BT /F1 10 Tf 50 479 Td (- React and Material UI admin dashboard for storefront operations.) Tj ET
+BT /F1 10 Tf 50 460 Td (- Live updates through WebSockets and AppSync GraphQL subscriptions.) Tj ET
+BT /F1 10 Tf 50 441 Td (- Square SDK integration for donations and e-commerce checkout.) Tj ET
+BT /F1 10 Tf 50 422 Td (- Database-driven internationalization for multi-language content.) Tj ET
+BT /F2 11 Tf 50 402 Td (Revelers Club - Loyalty and rewards | January 2026 - Present) Tj ET
+BT /F1 11 Tf 50 379 Td (Consumer loyalty portal for Fire & Vine Hospitality, built while employed at Aptlylabs.) Tj ET
+BT /F1 10 Tf 50 357 Td (- React and Material UI portal for points, tier progression, rewards redemption, and) Tj ET
+BT /F1 10 Tf 50 344 Td (  engagement widgets.) Tj ET
+BT /F1 10 Tf 50 325 Td (- Node.js and Express REST API with CrowdTwist for registration, purchases, rewards,) Tj ET
+BT /F1 10 Tf 50 312 Td (  and points expiration.) Tj ET
+BT /F1 10 Tf 50 293 Td (- PostgreSQL data with Sequelize for locations, events, private dining, and static) Tj ET
+BT /F1 10 Tf 50 280 Td (  content.) Tj ET
+BT /F1 10 Tf 50 261 Td (- React admin panel for restaurant locations, events, and dining options.) Tj ET
+BT /F2 11 Tf 50 241 Td (Shrec - Smart voice recording application) Tj ET
+BT /F1 11 Tf 50 218 Td (Frontend contribution: React interface for audio recording, speech-to-text presentation,) Tj ET
+BT /F1 11 Tf 50 204 Td (and summaries. The transcription provider and backend are not listed because they were) Tj ET
+BT /F1 11 Tf 50 190 Td (not confirmed.) Tj ET
+0.75 0.78 0.82 RG
+50 174 m 562 174 l S
+0 0 0 RG
+BT /F2 13 Tf 50 153 Td (EDUCATION) Tj ET
+BT /F2 11 Tf 50 132 Td (Bachelor of Technology in Computer Science) Tj ET
+BT /F1 11 Tf 50 109 Td (Model Engineering College, Kochi, India | July 2019 - July 2023 | GPA 8.34) Tj ET
+BT /F1 11 Tf 50 86 Td (Higher Secondary, St. Vincent De Paul Public School, Pala | 2017 - 2019 | CGPA 9.60) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 792] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+7 0 obj
+<< /Type /Pages /Count 2 /Kids [5 0 R 6 0 R] >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 7 0 R >>
+endobj
+9 0 obj
+<< /Title (Rahul S Kumar - Resume) /Author (Rahul S Kumar) >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000003505 00000 n 
+0000006787 00000 n 
+0000006923 00000 n 
+0000007059 00000 n 
+0000007122 00000 n 
+0000007171 00000 n 
+trailer << /Size 10 /Root 8 0 R /Info 9 0 R >>
+startxref
+7248
+%%EOF
