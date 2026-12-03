@@ -13,13 +13,13 @@ import { SectionHeading } from '../components/SectionHeading.tsx'
 
 export function Contact() {
   return (
-    <Section id="contact" labelledBy="contact-heading" className="bg-bg-secondary">
-      <div className="grid gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
+    <Section id="contact" labelledBy="contact-heading">
+      <div className="grid gap-12 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
         <div>
           <SectionHeading
             id="contact-heading"
-            eyebrow="Contact"
-            title="Let's build something meaningful together."
+            eyebrow="Write"
+            title="Contact"
             description="I'm open to frontend development opportunities and conversations about building useful, scalable web applications."
           />
           <ul className="mt-8 space-y-3 text-sm">
@@ -98,7 +98,7 @@ function ContactForm() {
   }
 
   return (
-    <form noValidate onSubmit={onSubmit} className="border border-border bg-card p-5 sm:p-6">
+    <form noValidate onSubmit={onSubmit} className="border-t border-border pt-6">
       <p className="text-sm leading-6 text-muted">All fields are required. This form does not send email by itself.</p>
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
         <Field
@@ -182,7 +182,7 @@ function Field({
   const helperId = `${id}-helper`
   const describedBy = [helper ? helperId : null, error ? errorId : null].filter(Boolean).join(' ') || undefined
   const className =
-    'mt-1 w-full rounded-lg border border-border bg-bg px-3 py-2.5 text-sm text-text aria-invalid:border-danger'
+    'mt-1 w-full border-b border-border bg-transparent px-0 py-2.5 text-sm text-text outline-none aria-invalid:border-danger'
 
   return (
     <div>

@@ -5,12 +5,12 @@ type Variant = 'primary' | 'secondary' | 'ghost'
 
 const variantClass: Record<Variant, string> = {
   primary: 'bg-accent text-on-accent hover:bg-accent-strong',
-  secondary: 'border border-border bg-card text-text hover:border-accent',
-  ghost: 'text-muted hover:text-text',
+  secondary: 'border border-border text-text hover:border-text',
+  ghost: 'px-0 text-muted underline decoration-border underline-offset-4 hover:text-text hover:decoration-text',
 }
 
 const baseClass =
-  'inline-flex min-h-11 items-center justify-center gap-2 rounded-sm px-4 text-sm font-medium transition-colors'
+  'inline-flex min-h-11 items-center justify-center gap-2 px-4 text-sm transition-colors'
 
 type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
   variant?: Variant

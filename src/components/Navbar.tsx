@@ -57,7 +57,7 @@ export function Navbar() {
             <ThemeToggle />
             <button
               type="button"
-              className="inline-flex size-11 items-center justify-center rounded-lg border border-border text-text lg:hidden"
+              className="inline-flex size-11 items-center justify-center border border-border text-text lg:hidden"
               aria-expanded={open}
               aria-controls="mobile-navigation"
               aria-label={open ? 'Close menu' : 'Open menu'}

@@ -53,7 +53,7 @@ export function ProjectCaseStudy({ project, onClose }: { project: Project; onClo
         type="button"
         tabIndex={-1}
         aria-hidden="true"
-        className="absolute inset-0 bg-[#020617]/70"
+        className="absolute inset-0 bg-black/75"
         onClick={onClose}
       />
       <div
@@ -77,7 +77,7 @@ export function ProjectCaseStudy({ project, onClose }: { project: Project; onClo
             type="button"
             data-autofocus
             onClick={onClose}
-            className="inline-flex min-h-11 shrink-0 items-center rounded-lg border border-border px-3 text-sm text-text hover:border-accent"
+            className="inline-flex min-h-11 shrink-0 items-center border border-border px-3 text-sm text-text hover:border-text"
           >
             Close case study
           </button>
@@ -86,7 +86,7 @@ export function ProjectCaseStudy({ project, onClose }: { project: Project; onClo
         <p id={contextId} className="mt-5 text-sm leading-7 text-muted">
           {project.context}
         </p>
-        <p className="mt-4 rounded-lg border border-border bg-bg px-4 py-3 text-sm leading-6 text-muted">
+        <p className="mt-4 border-l border-border pl-4 text-sm leading-6 text-muted">
           {project.limitations}
         </p>
 

@@ -11,7 +11,7 @@ export function Skills() {
         eyebrow="Practice"
         title="Skills"
       />
-      <div className="mt-8 border-b border-border">
+      <div className="mt-12 border-b border-border">
         {skillGroups.map((group) => (
           <SkillCard key={group.id} group={group} />
         ))}

@@ -20,7 +20,7 @@ export function SocialLinks({ className }: { className?: string }) {
           <li key={item.label}>
             <a
               href={item.href}
-              className="inline-flex size-11 items-center justify-center rounded-lg border border-border text-muted transition-colors hover:border-accent hover:text-text"
+              className="inline-flex size-11 items-center justify-center border border-border text-muted transition-colors hover:border-text hover:text-text"
               aria-label={external ? `${item.label} (opens in a new tab)` : item.label}
               {...(external ? { target: '_blank', rel: 'noreferrer noopener' } : {})}
             >
